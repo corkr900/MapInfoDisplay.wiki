@@ -7,8 +7,8 @@ Before using this mod, you will have to install it, launch the game, and enter a
 Then, find the files. They will be in the folder: `<the folder containing Celeste.exe>/ModFiles/corkr900_MapInfoDisplay/`.
 
 To display the output in streaming software such as OBS, you have two options:
-1. Create a text source that gets the text from the text file
-2. Create a browser source and use the file path of the HTML file in that folder as the URL.
+1. Create a text source that gets the text from the TXT file in that folder
+2. Create a browser source of the HTML file in that folder.
 
 # Customization
 
